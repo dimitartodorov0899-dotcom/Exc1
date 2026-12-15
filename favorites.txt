@@ -1,3 +1,10 @@
+Favorites foods
+
 coca cola 
 steak 
 letuce
+=======
+Favorites movies
+monk 
+mit
+kiko
